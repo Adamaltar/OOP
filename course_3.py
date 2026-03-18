@@ -110,7 +110,7 @@ else:
     print("The word is not part of the text")
 
 
-# the in operator returns a boolean value - true or false
+# the in operator returns a boolean value - True or False
 
 # FUNCTIONS 
 # in order to create a function, we use the def keyword, followed by the name of the function and the list of parameters
